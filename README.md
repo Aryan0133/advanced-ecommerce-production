@@ -29,3 +29,4 @@ Run database/schema.sql in MySQL.
 - Razorpay Integration
 - Admin Dashboard
 - AI Recommendations
+"# advanced-ecommerce-app" 
